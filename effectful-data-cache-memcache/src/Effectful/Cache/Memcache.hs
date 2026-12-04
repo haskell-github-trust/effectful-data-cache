@@ -85,7 +85,7 @@ withMemcache codec c ref = \case
  where
   key = encodeKey codec
   get k = (>>= \(v, _, _) -> decodeValue codec v) <$> M.get c (key k)
-  del k = void (M.delete c (key k) 0)
+  del k = void (M.delete c (key k) Nothing)
   set ts k v =
     expiration ts >>= \case
       Nothing -> del k

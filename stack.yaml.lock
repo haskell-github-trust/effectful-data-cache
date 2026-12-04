@@ -3,7 +3,14 @@
 # For more information, please see the documentation at:
 #   https://docs.haskellstack.org/en/stable/topics/lock_files
 
-packages: []
+packages:
+- completed:
+    hackage: memcache-0.6.0.0@sha256:d65d57313a3b930ca2c90090226950b0c259c1a966cd52a38e9ff24003c7755b,5992
+    pantry-tree:
+      sha256: 14fb2c1eb5d4abdf1eaafed420ab41a336743ad8fe2659bc8ca9232be80c125a
+      size: 1874
+  original:
+    hackage: memcache-0.6.0.0
 snapshots:
 - completed:
     sha256: 437f77a4c20d863a71b26e38958c0fbf1204128583b7ef4ca4aaa89b935e4ce6
