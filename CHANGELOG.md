@@ -1,3 +1,9 @@
+## [2.2.3](https://github.com/haskell-github-trust/effectful-data-cache/compare/2.2.2...2.2.3) (2026-12-04)
+
+### Bug Fixes
+
+* **deps:** upgrade memcache to 0.6 ([f878b02](https://github.com/haskell-github-trust/effectful-data-cache/commit/f878b02b026552913497880f1186aba5aa674df2))
+
 ## [2.2.2](https://github.com/haskell-github-trust/effectful-data-cache/compare/2.2.1...2.2.2) (2026-11-16)
 
 ### Bug Fixes
