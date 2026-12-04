@@ -4,3 +4,5 @@ packages:
   - .
   - effectful-data-cache-opentelemetry
   - effectful-data-cache-memcache
+extra-deps:
+  - memcache-0.6.0.0
